@@ -1,0 +1,10 @@
+{
+  "scheduleEnabled": true,
+  "preMinutes": 6,
+  "mainMinutes": 3,
+  "earlyShiftMinutes": 2,
+  "staleSeconds": 180,
+  "goodAccuracy": 300,
+  "maxLeadDistance": 2000,
+  "preAlarmSeconds": 10
+}
