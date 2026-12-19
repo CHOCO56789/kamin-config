@@ -9,5 +9,7 @@
   "preAlarmSeconds": 10,
   "feedbackURL": "https://docs.google.com/forms/d/e/1FAIpQLSfSEIpVZECd2kBP71QiDGYIk2D3nNtQneGCXaFayRHWWgfZFg/formResponse",
   "feedbackEntry": "entry.296289271",
-  "feedbackMetaEntry": "entry.595961126"
+  "feedbackMetaEntry": "entry.595961126",
+  "stationPreMinutes": 8,
+  "stationMainMinutes": 3
 }
