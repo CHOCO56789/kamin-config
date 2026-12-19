@@ -5,7 +5,7 @@
   "earlyShiftMinutes": 2,
   "staleSeconds": 180,
   "goodAccuracy": 300,
-  "maxLeadDistance": 2000,
+  "maxLeadDistance": 400,
   "preAlarmSeconds": 10,
   "feedbackURL": "https://docs.google.com/forms/d/e/1FAIpQLSfSEIpVZECd2kBP71QiDGYIk2D3nNtQneGCXaFayRHWWgfZFg/formResponse",
   "feedbackEntry": "entry.296289271",
